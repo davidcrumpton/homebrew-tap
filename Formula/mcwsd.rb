@@ -5,13 +5,13 @@
 class Mcwsd < Formula
   desc "Workspace daemon for ephemeral coding-agent development environments"
   homepage "https://github.com/davidcrumpton/mcwsd"
-  version "0.5.6"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.5.6/mcwsd_0.5.6_darwin_amd64.tar.gz"
-      sha256 "a66b2febd2fc25de84b86e02f08226df24d4a596da8ab2ff9835edf384922d80"
+      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.6.0/mcwsd_0.6.0_darwin_amd64.tar.gz"
+      sha256 "70d2e91fe80d439292ac3af4f81696baff2f6185f9bc7a17a086c6a78a7071ff"
 
       define_method(:install) do
         bin.install "mcwsd"
@@ -21,8 +21,8 @@ class Mcwsd < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.5.6/mcwsd_0.5.6_darwin_arm64.tar.gz"
-      sha256 "7171ac4c0be73ebfc17f63516b218cd363cf289c23aba1acfe7ce2a7206a0e0d"
+      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.6.0/mcwsd_0.6.0_darwin_arm64.tar.gz"
+      sha256 "ae2736696d6d1346a9cb400ae892b4b833513539d82e97c6cbedbaf97280d4a0"
 
       define_method(:install) do
         bin.install "mcwsd"
@@ -35,8 +35,8 @@ class Mcwsd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.5.6/mcwsd_0.5.6_linux_amd64.tar.gz"
-      sha256 "2ad26243fd58c40e568e0d0fb12d7df226e8341b8b8281ac7ebab8dd33aa3ac9"
+      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.6.0/mcwsd_0.6.0_linux_amd64.tar.gz"
+      sha256 "e0184d0520e4774015037f3b2856eba141d010cde5a28b5d65abef88bf54fdcf"
       define_method(:install) do
         bin.install "mcwsd"
         # The daemon needs an explicit --plugin path, so keep the runtime plugins
@@ -45,8 +45,8 @@ class Mcwsd < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.5.6/mcwsd_0.5.6_linux_arm64.tar.gz"
-      sha256 "abcdfc36e3991ef8c9ca7208b8228ee362a0314e26849c72d12d5b531261476c"
+      url "https://github.com/davidcrumpton/mcwsd/releases/download/v0.6.0/mcwsd_0.6.0_linux_arm64.tar.gz"
+      sha256 "7bd2c82bb929cec17f6888e5c86f80614a02ba89124974a6d0b60d386e12d8e3"
       define_method(:install) do
         bin.install "mcwsd"
         # The daemon needs an explicit --plugin path, so keep the runtime plugins
